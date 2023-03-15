@@ -12,7 +12,7 @@ Needless to say, your own tests should also be non-trivial (e.g. a test that is 
 
 ### Meaningful Tests take thoughts and effort
 
-```
+```py
 from emailnetwork.summary import DomainSummary
 
 class TestSummary(TestCase):
